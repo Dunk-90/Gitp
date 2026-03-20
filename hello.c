@@ -7,5 +7,6 @@ int main(){
    fgets(name,sizeof(name),stdin);
    printf("Name:");
    fputs(name);
+   printf("Just fiishing learning all about ssh keys");
 return 0;
 }
